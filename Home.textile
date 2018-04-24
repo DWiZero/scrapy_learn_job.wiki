@@ -1,0 +1,4 @@
+参考：https://blog.csdn.net/caimouse/article/details/77647952
+1.python3.6 安装Twisted出错怎么办
+2.运行scrapy crawl {项目名}时出错：
+ImportError: DLL load failed: %1 不是有效的 Win32 应用程序。
