@@ -1,0 +1,25 @@
+1.URL：https://www.zhipin.com/c101280600-p100101/
+C:城市编号，101280600：深圳
+P:职位编号，100101：java
+
+2.URL：https://www.zhipin.com/c101280600-p100101/?page=2&ka=page-2
+第二页
+
+3.下一页：#main > div > div.job-list > div.page > a.next
+
+页面元素：
+工作列表：#main > div > div.job-list
+各个工作：#main > div > div.job-list > ul
+具体：#main > div > div.job-list > ul > li
+#main > div > div.job-list > ul > li > div.job-primary
+
+工作名称：
+#main > div > div.job-list > ul > li:nth-child(1) > div > div.info-primary > h3
+名称：#main > div > div.job-list > ul > li:nth-child(1) > div > div.info-primary > h3 > a > div.job-title
+薪资：#main > div > div.job-list > ul > li:nth-child(1) > div > div.info-primary > h3 > a > span
+
+工作描述：#main > div > div.job-list > ul > li:nth-child(1) > div > div.info-primary >p
+
+工司名称：#main > div > div.job-list > ul > li:nth-child(1) > div > div.info-company > div > h3
+工司描述：#main > div > div.job-list > ul > li:nth-child(1) > div > div.info-company > div > p
+
